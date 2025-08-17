@@ -1,0 +1,21 @@
+
+
+h1 {
+    color: darkblue;
+}
+
+h5 {
+    color: blue;
+}
+
+
+a {
+    color: red;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: grey;
+    margin: 0;
+    padding: 0;
+}
